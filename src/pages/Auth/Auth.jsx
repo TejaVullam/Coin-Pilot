@@ -164,7 +164,6 @@ const Auth = () => {
             <div className='flex justify-between items-center mb-8'>
               <div className='flex items-center gap-2 text-xl font-bold'>
                 <span>💡</span>
-                <span>Kuladeep Reddy</span>
               </div>
               <button
                 className='text-sm text-gray-300 hover:text-white transition-colors'
